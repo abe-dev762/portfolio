@@ -166,7 +166,7 @@ export default function About() {
             {...cardHoverSmall}
           >
             <h3 className="text-xl font-semibold mb-2">Self-Driven Learning and Development</h3>
-            <p className="text-primary mb-2">April 2025 - Present</p>
+            <p className="text-primary mb-2">August 2024 - Present</p>
             <ul className="text-secondary list-disc list-inside space-y-2">
               <li>Developed and deployed <strong>full-stack applications</strong> including an <strong>E-commerce Platform</strong>, <strong>Social Media App</strong>, and <strong>Expense Tracker</strong> using Next.js, TypeScript, PostgreSQL, Prisma, Payment integration(Stripe) and Tailwind CSS.</li>
               <li>Created responsive UIs like <strong>Blomma</strong> to demonstrate React, Redux, and vanilla JavaScript expertise.</li>
