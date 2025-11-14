@@ -4,7 +4,8 @@ import {
   FaLaptopCode,
   FaCode,
   FaGraduationCap,
-  FaNodeJs, 
+  FaNodeJs,
+  FaJava,
   FaGitAlt, 
   FaSyncAlt 
 } from "react-icons/fa";
@@ -25,6 +26,8 @@ import { SiReact,
         SiCss3,
         SiExpress,
         SiMongodb,
+        SiPostgresql,
+        SiSpringboot,
         SiMysql,
         SiBootstrap,
         SiKubernetes,
@@ -113,6 +116,15 @@ export default function About() {
               </li>
               <li className="flex items-center gap-2">
                 <SiMysql className="text-blue-500" /> MySQL
+              </li>
+               <li className="flex items-center gap-2">
+                <SiPostgresql className="text-blue-600" /> PostgreSQL
+              </li>
+               <li className="flex items-center gap-2">
+                <FaJava className="text-red-500" /> Java
+              </li>
+              <li className="flex items-center gap-2">
+                <SiSpringboot className="text-green-500" /> Spring Boot
               </li>
             </ul>
           </motion.div>
