@@ -9,6 +9,7 @@ import {
   FaGitAlt, 
   FaSyncAlt 
 } from "react-icons/fa";
+import { FaGolang } from 'react-icons/fa6';
 import { 
   fadeInUp, 
   fadeInDown, 
@@ -125,6 +126,9 @@ export default function About() {
               </li>
               <li className="flex items-center gap-2">
                 <SiSpringboot className="text-green-500" /> Spring Boot
+              </li>
+              <li className="flex items-center gap-2">
+                <FaGolang className="text-blue-600" /> Golang
               </li>
             </ul>
           </motion.div>
