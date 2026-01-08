@@ -9,13 +9,13 @@ export const projects: Project[] = [
         demoLink: 'https://marga-shop-e-commerce.vercel.app',
         image: '/project/e-commerce.png',
       },
-       {
-        title: 'E-Commerce APIs',
-        description: 'A back-end project with Golang',
-        technologies: ['Golang'],
-        githubLink: 'https://github.com/abe-dev762/ecommerce_api',
-        demoLink: 'https://hub.docker.com/repository/docker/abe762/ecommerce-api',
-        image: '/project/ecommerce-api.png',
+      {
+        title: 'Contact Back-end API',
+        description: 'A Back-end Project built with JavaScript, Express, and MongoDB',
+        technologies: ['JavaScript', 'MongoDB', 'JWT', 'Express', 'bcrypt'],
+        githubLink: 'https://github.com/abe-dev762/contact-backend-api',
+        demoLink: 'https://github.com/abe-dev762/contact-backend-api',
+        image: '/project/contact-backend.png',
       },
       {
         title: 'Blomma',
